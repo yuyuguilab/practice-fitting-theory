@@ -39,7 +39,7 @@ This paper builds on a prior empirical audit: [Success Provides Direction, Failu
 
 ```
 paper.pdf / paper.tex / paper.bbl   # English manuscript (compiled + source)
-references.bib                      # 107 numbered references
+references.bib                      # 112 numbered references
 figures/                            # Fig 1 theory framework, Fig 2 evidence map,
                                     # Fig 3 stance x dimension heatmap (300 dpi)
 analysis/coding_data.py             # All 80 coded records + reproducible tables/figures

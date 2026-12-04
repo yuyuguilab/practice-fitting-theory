@@ -289,8 +289,8 @@ Whether the flow is fitted well — across the full spectrum, along the full cou
 9. Gabriel, I. (2020). Artificial intelligence, values, and alignment. *Minds & Machines*, 30, 411–437.
 10. Salaudeen, O., Reuel, A., Ahmed, A., Bedi, S., Robertson, Z., Sundar, S., Domingue, B., Wang, A., & Koyejo, S. (2025). *Measurement to meaning: A validity-centered framework for AI evaluation*. arXiv:2505.10573.
 11. Legg, S., & Hutter, M. (2007). *Universal intelligence: A definition of machine intelligence*. arXiv:0712.3329.
-12. Morris, J. R., et al. (2023). *Levels of AGI: Operationalizing progress on the path to AGI*. arXiv:2311.02462. (Google DeepMind.)
-13. Kwa, J., et al. (2025). *Measuring AI ability to complete long tasks*. arXiv:2503.14499. (METR.)
+12. Morris, M. R., et al. (2023). *Levels of AGI: Operationalizing progress on the path to AGI*. arXiv:2311.02462. (Google DeepMind.)
+13. Kwa, T., et al. (2025). *Measuring AI ability to complete long tasks*. arXiv:2503.14499. (METR.)
 14. Ilić, D., et al. (2024). Evidence of interrelated cognitive-like capabilities in large language models. *Intelligence* (S0160289624000527); arXiv:2310.11616.
 15. Gignac, G. E. (2025). Psychometrically derived 60-question benchmarks for large language model evaluation. *Intelligence*, 110 (S016028962500025X).
 16. Tesler, L. (1997). *The AI effect* [essay]. nomodes.com.
