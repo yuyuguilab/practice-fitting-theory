@@ -5,12 +5,12 @@
   \providecommand{\doi}[1]{doi: #1}\else
   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem[Villalobos et~al.(2022)Villalobos, Sevilla, Ho, Barrett, and
-  Besiroglu]{villalobos2022data}
-Pablo Villalobos, Jaime Sevilla, Lennart Ho, David Barrett, and Tamay
-  Besiroglu.
-\newblock Will we run out of data? {L}imits of {LLM} scaling based on projected
-  dataset size sequences, 2022.
+\bibitem[Villalobos et~al.(2022)Villalobos, Sevilla, Ho, Besiroglu, Heim, and
+  Hobbhahn]{villalobos2022data}
+Pablo Villalobos, Jaime Sevilla, Anson Ho, Tamay Besiroglu, Lennart Heim, and
+  Marius Hobbhahn.
+\newblock Will we run out of data? {A}n analysis of the limits of scaling
+  datasets in machine learning, 2022.
 
 \bibitem[Grattafiori et~al.(2024)Grattafiori, Dubey, Jauhri, Pandey, Kadian,
   et~al.]{grattafiori2024llama3}
@@ -81,12 +81,12 @@ Shane Legg and Marcus Hutter.
 
 \bibitem[Morris et~al.(2023)Morris, Sohl-Dickstein, Fiedel,
   et~al.]{morris2023levels}
-J.~R. Morris, J.~Sohl-Dickstein, N.~Fiedel, et~al.
+M.~R. Morris, J.~Sohl-Dickstein, N.~Fiedel, et~al.
 \newblock Levels of {AGI}: {O}perationalizing progress on the path to {AGI},
   2023.
 
-\bibitem[Kwa et~al.(2025)Kwa, Le, Zhang, et~al.]{kwa2025measuring}
-J.~Kwa, S.~Le, D.~Zhang, et~al.
+\bibitem[Kwa et~al.(2025)Kwa, West, Becker, et~al.]{kwa2025measuring}
+T.~Kwa, B.~West, J.~Becker, et~al.
 \newblock Measuring {AI} ability to complete long tasks, 2025.
 \newblock METR. Task-horizon doubling ~every 7 months.
 
@@ -231,10 +231,10 @@ S.~Yuan, R.~Lin, M.~Li, et~al.
 
 \bibitem[Hertwig and Erev(2009)]{hertwig2009description}
 Ralph Hertwig and Ido Erev.
-\newblock The description--experience gap in risky choice: {A} review.
+\newblock The description--experience gap in risky choice.
 \newblock \emph{Trends in Cognitive Sciences}, 13\penalty0 (12):\penalty0
   517--523, 2009.
-\newblock \doi{10.1016/j.tics.2009.09.021}.
+\newblock \doi{10.1016/j.tics.2009.09.004}.
 
 \bibitem[Wittgenstein(1953)]{wittgenstein1953philosophical}
 Ludwig Wittgenstein.
@@ -456,7 +456,7 @@ Andreas Haupt and Erik Brynjolfsson.
   alone.
 
 \bibitem[Shoresh and Loewenstein(2024)]{shoresh2024modeling}
-Dean Shoresh and Yonatan Loewenstein.
+David Shoresh and Yonatan Loewenstein.
 \newblock Modeling the centaur: {H}uman--machine synergy in sequential decision
   making, 2024.
 \newblock VERIFICATION CORRECTION \#1: arXiv:2412.18593 is this paper --- NOT

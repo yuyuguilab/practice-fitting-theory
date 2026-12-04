@@ -39,7 +39,7 @@
 
 ```
 paper.pdf / paper.tex / paper.bbl   # 英文论文（编译产物 + 源码）
-references.bib                      # 107 条编号参考文献
+references.bib                      # 112 条编号参考文献
 figures/                            # 图1 理论框架、图2 证据地图、图3 立场×维度热图（300dpi）
 analysis/coding_data.py             # 全部 80 条编码记录 + 可复现表格/图件
 analysis/corpus_v1.csv              # 完整编码语料（80 篇 × 24 字段）
