@@ -35,6 +35,15 @@ The one-line result: **the topic is touched; the axis is never named.**
 
 This paper builds on a prior empirical audit: [Success Provides Direction, Failure Provides Precision (DOI 10.5281/zenodo.23355929)](https://doi.org/10.5281/zenodo.23355929). The engineering methodology for practice-flow data is the companion paper *Fitting the Practice: A Data Methodology for Frontier Model Training, with a Readiness Audit of 2026 Flagship Pipelines* ([GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)).
 
+## Build
+
+```bash
+tectonic paper.tex      # English edition
+tectonic paper_zh.tex   # Chinese edition
+```
+
+Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads the CTAN bundle over the network; later builds work offline with `tectonic --only-cached`.
+
 ## Contents
 
 ```
