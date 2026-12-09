@@ -1,14 +1,14 @@
 **English** | [简体中文](README.zh-CN.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23391808.svg)](https://doi.org/10.5281/zenodo.23391808)
+
 # Fitting the Practice, Not the Works: A Human-Referential Theory of AGI
 
-*Yugui Yu · YYG Strategy Lab · they4897@gmail.com*
+**Yugui Yu** (YYG Strategy Lab)
 
-**[Read the paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Figures](figures/) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23391808.svg)](https://doi.org/10.5281/zenodo.23391808)**
+**[Read the paper (PDF)](paper.pdf) · [中文版论文](paper_zh.pdf) · [LaTeX source](paper.tex) · [Figures](figures/)**
 
-## The theory in one sentence
-
-*Fitting the Practice, Not the Works* states the **human-referential fitting theory of AGI** (AGI 人本拟合论):
+This repository states the **human-referential fitting theory of AGI** (AGI 人本拟合论) and its first empirical audit. *Fitting the Practice, Not the Works* states the theory:
 
 The object of fitting is not humanity's works but its practice — the full spectrum and the full course of human experience; **the stock has a wall; the flow does not.**
 
@@ -35,10 +35,10 @@ The one-line result: **the topic is touched; the axis is never named.**
 
 This paper builds on a prior empirical audit: [Success Provides Direction, Failure Provides Precision (DOI 10.5281/zenodo.23355929)](https://doi.org/10.5281/zenodo.23355929). The engineering methodology for practice-flow data is the companion paper *Fitting the Practice: A Data Methodology for Frontier Model Training, with a Readiness Audit of 2026 Flagship Pipelines* ([GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)).
 
-## Repository Structure
+## Contents
 
 ```
-paper.pdf / paper.tex / paper.bbl   # English manuscript (compiled + source)
+paper.pdf / paper_zh.pdf / paper.tex / paper_zh.tex   # both editions (compiled + source)
 references.bib                      # 112 numbered references
 figures/                            # Fig 1 theory framework, Fig 2 evidence map,
                                     # Fig 3 stance x dimension heatmap (300 dpi)
@@ -53,24 +53,22 @@ analysis/tables/                    # Table CSVs incl. supplement S1 (concurrent
 
 ```bash
 python3 analysis/coding_data.py    # regenerates all tables + figures from embedded coding records
-tectonic paper.tex                 # rebuild the PDF (requires references.bib + figures/)
+tectonic paper.tex                 # rebuild the English PDF
+tectonic paper_zh.tex              # rebuild the Chinese PDF
 ```
 
 Every coding decision in `analysis/coding_data.py` carries its supporting quotation, source URL, and confidence tier. All claims are bounded to the corpus ("within this corpus"); the map is a purposeful sample, not a population inference. Cohen's κ from a 20% stratified blind re-coding: **0.731 overall** (pre-registered threshold 0.70); D8 = 0.765, with the D8-explicit count matching the original (0/16). Data and logs: `analysis/kappa_recoding_v1.json`.
 
-## Citation
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23391808.svg)](https://doi.org/10.5281/zenodo.23391808)
+## Cite
 
 ```bibtex
 @article{yu2026practicefitting,
   title   = {Fitting the Practice, Not the Works: A Human-Referential Theory of AGI},
   author  = {Yugui Yu},
-  journal = {YYG Strategy Lab, preprint},
+  journal = {Zenodo},
   year    = {2026},
-  month   = {10},
   doi     = {10.5281/zenodo.23391808},
-  url     = {https://github.com/yuyuguilab/practice-fitting-theory}
+  url     = {https://doi.org/10.5281/zenodo.23391808}
 }
 ```
 
