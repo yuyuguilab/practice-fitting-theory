@@ -35,6 +35,15 @@
 
 本文建立在此前实证审计之上：[《成功给方向，失败给精度》（DOI 10.5281/zenodo.23355929）](https://doi.org/10.5281/zenodo.23355929)。实践流数据的工程方法论见姊妹篇《拟合实践：前沿模型训练的数据方法论——附 2026 旗舰管线就绪度审计》（[GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)）。
 
+## 编译
+
+```bash
+tectonic paper.tex      # 英文版
+tectonic paper_zh.tex   # 中文版
+```
+
+依赖 [tectonic](https://tectonic-typesetting.dev/)；首次编译从网络下载 CTAN 资源包，之后可用 `tectonic --only-cached` 离线编译。
+
 ## 版本
 
 ```
