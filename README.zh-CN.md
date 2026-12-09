@@ -1,20 +1,20 @@
 [English](README.md) | **简体中文**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23391808.svg)](https://doi.org/10.5281/zenodo.23391808)
+
 # 拟合实践，而非作品：AGI 人本拟合论
 
-*余玉桂 · 余玉桂战略研究室 · they4897@gmail.com*
+**余玉桂**（余玉桂战略研究室）
 
-**[阅读论文（PDF）](paper.pdf) · [LaTeX 源码](paper.tex) · [图件](figures/) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23391808.svg)](https://doi.org/10.5281/zenodo.23391808)**
+**[阅读论文（PDF）](paper_zh.pdf) · [英文版论文](paper.pdf) · [LaTeX 源码](paper_zh.tex) · [图件](figures/)**
 
-## 理论一句话
-
-《拟合实践，而非作品》提出 **AGI 人本拟合论**（human-referential fitting theory——一种以人为参照的 AGI 理论）：
+本仓提出 **AGI 人本拟合论**（human-referential fitting theory——一种以人为参照的 AGI 理论）及其首次实证审计。《拟合实践，而非作品》陈述该理论：
 
 拟合对象不是人类的作品，而是人类的实践——经验的**全谱**与**全程**；**存量有墙，流量无墙。**
 
 三条相互连接的主张：
 
-1. **概念层** —— AGI 是一个哲学概念：只要"通用"以人类实践的开放集合为参照系，它就无法被归约为技术规格。
+1. **概念层** —— AGI 是一个哲学概念：只要“通用”以人类实践的开放集合为参照系，它就无法被归约为技术规格。
 2. **实现层** —— AGI 的手段是**实践拟合**（持续再生的流量：遥测、交互、失败、修复），而非**语料拟合**（被数据墙所限的存量作品）——后者是前者的第一阶段与永久基座：存量是实践的投影，墙限定它的未来，不否定它的过去。
 3. **定位层** —— AGI 应当作为**增强性工具**而非新主体来构建与治理：拟合是手段，增强人是目的。
 
@@ -35,10 +35,10 @@
 
 本文建立在此前实证审计之上：[《成功给方向，失败给精度》（DOI 10.5281/zenodo.23355929）](https://doi.org/10.5281/zenodo.23355929)。实践流数据的工程方法论见姊妹篇《拟合实践：前沿模型训练的数据方法论——附 2026 旗舰管线就绪度审计》（[GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)）。
 
-## 仓库结构
+## 版本
 
 ```
-paper.pdf / paper.tex / paper.bbl   # 英文论文（编译产物 + 源码）
+paper.pdf / paper_zh.pdf / paper.tex / paper_zh.tex   # 中英文论文（编译产物 + 源码）
 references.bib                      # 112 条编号参考文献
 figures/                            # 图1 理论框架、图2 证据地图、图3 立场×维度热图（300dpi）
 analysis/coding_data.py             # 全部 80 条编码记录 + 可复现表格/图件
@@ -52,24 +52,22 @@ analysis/tables/                    # 表格 CSV，含增补 S1（并发工作�
 
 ```bash
 python3 analysis/coding_data.py    # 从内嵌编码记录重建全部表格与图件
-tectonic paper.tex                 # 重新编译 PDF（需 references.bib + figures/）
+tectonic paper.tex                 # 重新编译英文 PDF
+tectonic paper_zh.tex              # 重新编译中文 PDF
 ```
 
-`analysis/coding_data.py` 中每条编码决策都带有支持引文、来源 URL 与置信层级。所有主张限定于语料内（"该语料内"）；证据地图是目的性样本，不做总体推断。20% 分层盲重编码的 Cohen κ：**总体 0.731**（预注册门槛 0.70）；D8 = 0.765，且 D8-明确计数与原始一致（0/16）。数据与日志：`analysis/kappa_recoding_v1.json`。
+`analysis/coding_data.py` 中每条编码决策都带有支持引文、来源 URL 与置信层级。所有主张限定于语料内（“该语料内”）；证据地图是目的性样本，不做总体推断。20% 分层盲重编码的 Cohen κ：**总体 0.731**（预注册门槛 0.70）；D8 = 0.765，且 D8-明确计数与原始一致（0/16）。数据与日志：`analysis/kappa_recoding_v1.json`。
 
 ## 引用
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23391808.svg)](https://doi.org/10.5281/zenodo.23391808)
 
 ```bibtex
 @article{yu2026practicefitting,
   title   = {Fitting the Practice, Not the Works: A Human-Referential Theory of AGI},
   author  = {Yugui Yu},
-  journal = {YYG Strategy Lab, preprint},
+  journal = {Zenodo},
   year    = {2026},
-  month   = {10},
   doi     = {10.5281/zenodo.23391808},
-  url     = {https://github.com/yuyuguilab/practice-fitting-theory}
+  url     = {https://doi.org/10.5281/zenodo.23391808}
 }
 ```
 
