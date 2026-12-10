@@ -33,9 +33,9 @@ Outputs:
   analysis/tables/tableS_gharbi_row.csv
   analysis/tables/tableS_A1xD_exploratory.csv
   analysis/corpus_v1.csv                 (full coded data, data-lock artifact)
-  figures/fig1_theory_framework.png      (300 dpi)
-  figures/fig2_evidence_map.png          (300 dpi)
-  figures/fig3_stance_dimension_heatmap.png (300 dpi)
+  figures/fig1_theory_framework.{png,pdf}      (PNG preview + vector PDF used in the paper)
+  figures/fig2_evidence_map.{png,pdf}
+  figures/fig3_stance_dimension_heatmap.{png,pdf}
   stdout: all tables + statistics in readable form
 
 Access-date anchor for all sources: 2026-10-15 (screening/verification calls
@@ -92,7 +92,7 @@ R.append(("W-001", "Universal Intelligence: A Definition of Machine Intelligence
     "Definition (upstream-verified): universal intelligence = ability to achieve goals in a wide range of environments; generality defined by environmental scope.",
     "A1=na: defines intelligence without reference to fitting human practice (CR5)."))
 R.append(("W-002", "Levels of AGI: Operationalizing Progress on the Path to AGI",
-    "Morris, J. R. et al. (Google DeepMind)", 2023, "arXiv / DeepMind report", "confirmed", "article",
+    "Morris, M. R. et al. (Google DeepMind)", 2023, "arXiv / DeepMind report", "confirmed", "article",
     "L1", "definition-spectrum", "na", "na", "", "--------", "T1", False, "high",
     False, "2311.02462", "", "https://arxiv.org/abs/2311.02462",
     "Taxonomy of AGI levels (generality x autonomy) as operationalization proxy.",
@@ -146,8 +146,8 @@ R.append(("W-010", "The Role of Rigor in Artificial Intelligence",
     False, "2607.03634", "", "https://arxiv.org/abs/2607.03634",
     "Three-part rigor framework (conceptual/epistemic/operational); deep learning prioritizes operational rigor without mature theoretical foundations.",
     "A1=na (CR4): critiques scientific rigor of AI; no stance on the fitting-human frame. Title+abstract verified 2026-10-14."))
-R.append(("W-011", "Die Stufen des Organischen und der Mensch [Levels of the Organic and the Human]",
-    "Plessner, H. (1928; new English translation 2024)", 1928, "book (new trans. 2024)", "confirmed", "book",
+R.append(("W-011", "Die Stufen des Organischen und der Mensch [Levels of Organic Life and the Human]",
+    "Plessner, H. (1928; English translation 2019, Fordham UP)", 1928, "book (Fordham UP trans. 2019)", "confirmed", "book",
     "L1", "phil-anthropology", "na", "na", "", "--------", "T1", True, "medium",
     False, "", "", "",
     "Law of natural artificiality: humans constitutively complete themselves through artifacts (upstream-verified anchor).",
@@ -203,7 +203,7 @@ R.append(("W-019", "Grounding the Vector Space of an Octopus: Word Meaning from 
     "Defense (upstream '辩护侧', venue verified): word meaning can be grounded in raw text to a substantial degree.",
     "A1=support: distributional meaning inherited from human use."))
 R.append(("W-020", "Kernels of selfhood: GPT-4o shows humanlike patterns of cognitive dissonance moderated by free choice",
-    "Lehr, S. A.; Saichandran, K.; Harmon-Jones, E.; Vitali, N.; Banaji, M. R.", 2025, "PNAS 122(35)", "confirmed", "article",
+    "Lehr, S. A.; Saichandran, K.; Harmon-Jones, E.; Vitali, N.; Banaji, M. R.", 2025, "PNAS 122(20)", "confirmed", "article",
     "L2", "fitting-evidence", "support", "na", "", "---E----", "T1", True, "high",
     False, "", "10.1073/pnas.2501823122", "https://www.pnas.org/doi/10.1073/pnas.2501823122",
     "GPT-4o reproduces humanlike cognitive-dissonance / self-justification patterns in the free-choice paradigm.",
@@ -294,7 +294,7 @@ R.append(("W-034", "AI models collapse when trained on recursively generated dat
     "Recursive training on generated data degrades output distributions (tails lost first).",
     "CODEBOOK-FIXED: A1=na (recursive degeneration dynamics, no stance on fitting humans), D7=E. Fitting object is model output, not human works (D1='-')."))
 R.append(("W-035", "Will we run out of data? Limits of LLM scaling based on human-generated data",
-    "Villalobos, P.; Sevilla, J.; Ho, L.; Barrett, D.; Besiroglu, T. (Epoch AI)", 2022, "arXiv / Epoch report", "confirmed", "tech-report",
+    "Villalobos, P.; Sevilla, J.; Ho, A.; Besiroglu, T.; Heim, L.; Hobbhahn, M. (Epoch AI)", 2022, "arXiv / Epoch report", "confirmed", "tech-report",
     "L2", "counter-adjacent", "na", "na", "", "E-------", "T1", False, "high",
     False, "2211.04325", "", "https://arxiv.org/abs/2211.04325",
     "Effective public stock of human-generated text ~300T tokens; compute demand overtakes supply ('data wall').",
@@ -398,11 +398,11 @@ R.append(("W-051", "Modeling the Centaur: Human-Machine Synergy in Sequential De
     "Maia (human-like chess) + Leela (RL) mixture-of-experts: substantial human-machine synergy potential in chess.",
     "DATA-QUALITY FIX: arXiv:2412.18593 was misattributed upstream to Korinek & Stiglitz (NBER 2024); actual work is Shoresh & Loewenstein. Korinek & Stiglitz 2024 therefore EXCLUDED (unverifiable anchor). Synergy-potential counterpoint to centaur pessimism."))
 R.append(("W-052", "The Coming Wave [digital-species thesis]",
-    "Suleyman, M. (with Hoffman, G.)", 2023, "Bodley Head / Penguin", "confirmed", "book",
+    "Suleyman, M. (with Bhaskar, M.)", 2023, "Bodley Head / Penguin", "confirmed", "book",
     "L3", "counter-position", "na", "substitute", "", "--------", "T1", True, "medium",
     False, "", "", "",
     "AI as a coming wave / nascent digital species — a new kind of entity, not a tool (upstream characterization).",
-    "A2=substitute (codebook positive example). A1=na: species framing is identity-normative, no explicit claim about fitting human practice (CR4)."))
+    "A2=substitute (codebook positive example). A1=na: species framing is identity-normative, no explicit claim about fitting human practice (CR4). | authors corrected 2026-10-27 (with Hoffman -> with Bhaskar; caught by the blind second coder)"))
 R.append(("W-053", "Your AI Is Not a Tool [essay]",
     "Sacasas, L. M.", 2023, "The Convivial Society (newsletter)", "confirmed", "essay",
     "L3", "counter-position", "na", "anti_tool", "", "--------", "T1", False, "medium",
@@ -455,7 +455,7 @@ R.append(("W-060", "Aggregation Problems in Machine Ethics and AI Alignment",
     "'Alignment by social aggregation cannot replace moral aggregation but merely relocates it — often opaquely.'",
     "D3=E (aggregation as object of critique). Verified this session (co-author Slavkovik added; upstream had 'Baum' only)."))
 R.append(("W-061", "Collective Constitutional AI: Aligning a Language Model with Public Input",
-    "Anthropic (Huang, M. et al.)", 2025, "ACM FAccT 2025", "confirmed", "article",
+    "Anthropic (Huang, S. et al.)", 2024, "ACM FAccT 2024", "confirmed", "article",
     "L4", "plural-alignment", "na", "na", "", "--E--I--", "T1", True, "medium",
     False, "", "", "",
     "~1,000 US participants deliberate constitution content; collective value-fitting at scale.",
@@ -589,7 +589,7 @@ for w in CORPUS:
 
 LAYERS = ["L1", "L2", "L3", "L4", "L5"]
 LAYER_NAMES = {
-    "L1": "L1 Concept", "L2": "L2 Implementation", "L3": "L3 Positioning",
+    "L1": "L1 Concept", "L2": "L2 Implementation", "L3": "L3 Position",
     "L4": "L4 Tension", "L5": "L5 Methodological",
 }
 
@@ -630,7 +630,7 @@ def md_table(headers, rows):
 
 def write_csv(path, headers, rows):
     with open(path, "w", newline="", encoding="utf-8") as f:
-        csvw = csv.writer(f)
+        csvw = csv.writer(f, lineterminator="\n")  # LF line endings, as in the tracked CSV
         csvw.writerow(headers)
         csvw.writerows(rows)
 
@@ -826,31 +826,43 @@ def saturation():
 # Figures
 # ---------------------------------------------------------------------------
 
-LAYER_COLORS = {"L1": "#4C72B0", "L2": "#DD8452", "L3": "#55A868", "L4": "#C44E52", "L5": "#8172B3"}
+# Okabe-Ito palette (colour-vision-safe) + one marker shape per layer, so the layer
+# encoding does not depend on colour alone.
+LAYER_COLORS = {"L1": "#0072B2", "L2": "#E69F00", "L3": "#009E73", "L4": "#D55E00", "L5": "#CC79A7"}
+LAYER_MARKERS = {"L1": "o", "L2": "s", "L3": "^", "L4": "D", "L5": "v"}
+
+
+def save_figure(fig, stem):
+    """Write each figure twice: PNG (preview) and PDF (vector, the form used in the paper)."""
+    for ext in ("png", "pdf"):
+        fig.savefig(os.path.join(FIG_DIR, f"{stem}.{ext}"), dpi=300, bbox_inches="tight")
+    plt.close(fig)
+    print(f"\nFigure written: {FIG_DIR}/{stem}.png and .pdf")
+
 
 def fig1_framework():
     fig, ax = plt.subplots(figsize=(11.5, 7.6))
     ax.set_xlim(0, 10); ax.set_ylim(0, 10); ax.axis("off")
 
     # regions
-    stock = Rectangle((0.4, 1.2), 3.6, 7.2, facecolor="#EBEBEB", edgecolor="#999999", hatch="///", lw=1.0)
+    stock = Rectangle((0.4, 1.2), 3.6, 7.2, facecolor="#EBEBEB", edgecolor="#999999", lw=1.0)
     ax.add_patch(stock)
     flow = Rectangle((4.9, 1.2), 4.7, 7.2, facecolor="#E8F2E8", edgecolor="#55A868", lw=1.2)
     ax.add_patch(flow)
     # the data wall between stock and flow
     wall = Rectangle((4.15, 1.2), 0.55, 7.2, facecolor="#B0B0B0", edgecolor="#666666", hatch="O", lw=1.0)
     ax.add_patch(wall)
-    ax.text(4.42, 8.75, "DATA WALL\n(stock is finite)", ha="center", va="bottom",
+    ax.text(4.42, 8.55, "DATA WALL\n(stock is finite)", ha="center", va="bottom",
             fontsize=8.5, color="#555555", fontweight="bold")
 
     ax.text(2.2, 6.9, "CORPUS-FITTING\n(static misreading)", ha="center", fontsize=11, fontweight="bold", color="#555555")
-    ax.text(2.2, 6.15, "human works: text archives,\ncode bases, benchmark banks\n(the 'stock' — finite)", ha="center", fontsize=8.5, color="#555555")
-    ax.text(2.2, 4.9, "current industry default:\npretraining on curated stock\n(D1-E works: 6/80 across 2022–2026)",
+    ax.text(2.2, 6.15, "human works: text archives,\ncode bases, benchmark banks\n(the 'stock', finite)", ha="center", fontsize=8.5, color="#555555")
+    ax.text(2.2, 4.9, "current industry default:\npretraining on curated stock\n(D1-E works: 6/80 across 2022\u20132026)",
             ha="center", fontsize=8.5, color="#555555", style="italic")
 
     ax.text(7.25, 6.9, "PRACTICE-FITTING\n(dynamic reading)", ha="center", fontsize=11, fontweight="bold", color="#2F6B2F")
-    ax.text(7.25, 6.15, "telemetry, interaction logs, tool\ntrajectories, failure streams\n(the 'flow' — regenerates with life)", ha="center", fontsize=8.5, color="#2F6B2F")
-    ax.text(7.25, 5.2, "nascent (2026): employee failure\nsubmission, self-improvement\nloops — D2-E: 2/80, both 2026", ha="center", fontsize=8.5, color="#2F6B2F", style="italic")
+    ax.text(7.25, 6.15, "telemetry, interaction logs, tool\ntrajectories, failure streams\n(the 'flow', which regenerates with life)", ha="center", fontsize=8.5, color="#2F6B2F")
+    ax.text(7.25, 5.2, "nascent (2026): employee failure\nsubmission, self-improvement\nloops; D2-E: 2/80, both 2026", ha="center", fontsize=8.5, color="#2F6B2F", style="italic")
     # regeneration cycle arrow
     ax.add_patch(FancyArrowPatch((5.6, 3.0), (6.1, 3.9), connectionstyle="arc3,rad=0.6",
                                  arrowstyle="-|>", mutation_scale=14, color="#55A868", lw=1.6))
@@ -861,13 +873,15 @@ def fig1_framework():
     # the turn arrow (arcs OVER the wall: the response is to change source, not to climb it)
     ax.add_patch(FancyArrowPatch((3.95, 2.35), (5.05, 2.35), connectionstyle="arc3,rad=-0.45",
                                  arrowstyle="-|>", mutation_scale=20, color="#333333", lw=2.4))
-    ax.text(4.5, 1.85, "the turn", ha="center", fontsize=9.5, fontweight="bold")
-    ax.text(4.5, 1.45, "(theory's program: change source, not climb the wall)", ha="center", fontsize=7.5, color="#555555")
+    label_box = dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none")
+    ax.text(4.5, 3.25, "the turn", ha="center", va="center", fontsize=9.5, fontweight="bold", bbox=label_box)
+    ax.text(4.5, 1.85, "(change the source, do not climb the wall)", ha="center", va="center",
+            fontsize=7.5, color="#555555", bbox=label_box)
 
     # axes labels
-    ax.annotate("", xy=(9.8, 0.6), xytext=(0.2, 0.6), arrowprops=dict(arrowstyle="-|>", lw=1.4, color="black"))
-    ax.text(5.0, 0.18, "OBJECT OF FITTING:  human works (static stock)  \u2192  human practice (regenerating flow)",
-            ha="center", fontsize=10.5, fontweight="bold")
+    ax.annotate("", xy=(9.8, 0.52), xytext=(0.2, 0.52), arrowprops=dict(arrowstyle="-|>", lw=1.4, color="black"))
+    ax.text(5.0, 0.12, "OBJECT OF FITTING:  human works (static stock)  \u2192  human practice (regenerating flow)",
+            ha="center", va="bottom", fontsize=10.5, fontweight="bold")
     ax.annotate("", xy=(0.15, 9.0), xytext=(0.15, 0.9), arrowprops=dict(arrowstyle="-|>", lw=1.4, color="black"))
     ax.text(-0.15, 5.0, "FULL COURSE (time of practice)", rotation=90, va="center", ha="center",
             fontsize=10.5, fontweight="bold")
@@ -875,7 +889,7 @@ def fig1_framework():
     # spectrum sub-axes (coverage axes) under the flow region
     ax.text(7.05, 2.85, "coverage axes:  \u2713 who (D6)    \u2713 output distribution (D7)",
             fontsize=7.5, color="#2F6B2F", ha="center", fontweight="bold")
-    ax.text(7.05, 2.42, "\u2715 experience type (D8) \u2014 missing third axis (0/80 explicit)",
+    ax.text(7.05, 2.42, "\u2715 experience type (D8): missing third axis (0/80 explicit)",
             fontsize=7.5, color="#B22222", ha="center", fontweight="bold", style="italic")
 
     # fitting lag
@@ -887,78 +901,79 @@ def fig1_framework():
     ax.text(8.52, 4.0, "lag", fontsize=8, color="#B8860B", ha="right", fontweight="bold")
 
     # four termination boundaries
-    ax.plot([0.4, 9.6], [9.35, 9.35], color="#8B0000", lw=2.2, ls=(0, (6, 3)))
-    ax.text(5.0, 9.55, "B1  END OF THE PRACTICING SUBJECT  (the human term)",
-            ha="center", fontsize=9, color="#8B0000", fontweight="bold")
-    ax.plot([9.75, 9.75], [1.2, 8.4], color="#8B0000", lw=2.2, ls=(0, (6, 3)))
-    ax.text(9.62, 7.6, "B2  FITTER TRANSGRESSION (ASI):\nstudent surpasses all teachers \u2014\ncourse auto-completes",
-            rotation=90, va="top", ha="right", fontsize=8, color="#8B0000")
+    ax.plot([0.4, 9.6], [9.45, 9.45], color="#8B0000", lw=2.2, ls=(0, (6, 3)))
+    ax.text(5.0, 9.62, "B1  END OF THE PRACTICING SUBJECT",
+            ha="center", va="bottom", fontsize=9, color="#8B0000", fontweight="bold")
+    ax.plot([9.78, 9.78], [1.2, 8.4], color="#8B0000", lw=2.2, ls=(0, (6, 3)))
+    ax.text(9.7, 8.52, "B2  FITTER OVERREACH (ASI): the fitter outperforms every teacher;\nthe performance reference is exhausted",
+            ha="right", va="bottom", fontsize=8, color="#8B0000")
     ax.plot([0.4, 0.4, 4.9], [1.2, 0.95, 0.95], color="#7030A0", lw=1.8, ls=":")
-    ax.text(2.6, 1.05, "B3  INSTITUTIONAL BOUNDARY (law / privacy / consent) \u2014 flow extraction rights",
-            fontsize=8, color="#7030A0", ha="center", va="bottom")
+    ax.text(2.65, 0.88, "B3  INSTITUTIONAL BOUNDARY (law / privacy / consent)",
+            fontsize=8, color="#7030A0", ha="center", va="top")
     ax.add_patch(FancyArrowPatch((7.9, 4.35), (6.4, 4.35), connectionstyle="arc3,rad=-0.55",
                                  arrowstyle="-|>", mutation_scale=16, color="#B0561A", lw=2.0, linestyle="--"))
     ax.text(7.15, 4.6, "B4  SELF-REFERENTIAL CONTAMINATION\nthe mirror enters the room it reflects\n(fitted practice is colored by the fitter)",
             fontsize=8, color="#B0561A", ha="center", fontweight="bold")
 
-    ax.text(5.0, 10.15, "Human-Referential Fitting: Full Spectrum \u00d7 Full Course", ha="center",
-            fontsize=13.5, fontweight="bold")
-    ax.text(5.0, 9.85, "fitting human practice as the means, augmenting humans as the end (a tool, not a new subject)",
-            ha="center", fontsize=9.5, color="#333333", style="italic")
-
     fig.tight_layout()
-    fig.savefig(os.path.join(FIG_DIR, "fig1_theory_framework.png"), dpi=300, bbox_inches="tight")
-    plt.close(fig)
-    print(f"\nFigure written: {FIG_DIR}/fig1_theory_framework.png")
+    save_figure(fig, "fig1_theory_framework")
 
 def fig2_evidence_map():
     bins = YEAR_BINS
     bin_pos = {b: i for i, b in enumerate(bins)}
     dims = list(D_NAMES.keys())
-    rng = np.random.default_rng(20261015)
-    fig, axes = plt.subplots(1, 2, figsize=(12.5, 5.8), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(12.5, 6.0), sharey=True)
     for ax, mod, title in [(axes[0], "E", "Explicit treatment (E)"),
                            (axes[1], "I", "Implicit involvement (I)")]:
+        # One point per (work, dimension). Points of the same (dimension, year bin) group are laid
+        # out in rows of up to eight instead of jittered, so no point hides another and counts
+        # are readable.
+        groups = {}
         for w in CORPUS:
             if w["year"] is None:
                 continue
-            b = year_bin(w["year"])
             for di in range(8):
                 if w["D"][di] == mod:
-                    x = bin_pos[b] + rng.uniform(-0.30, 0.30)
-                    y = 7 - di + rng.uniform(-0.22, 0.22)
-                    ax.scatter(x, y, s=42, color=LAYER_COLORS[w["layer"]],
-                               alpha=0.85, edgecolors="white", linewidths=0.5, zorder=3)
+                    groups.setdefault((di, year_bin(w["year"])), []).append(w["layer"])
+        for (di, b), layers in groups.items():
+            layers = sorted(layers)
+            per_row = min(len(layers), 8)
+            nrows = -(-len(layers) // per_row)
+            for i, layer in enumerate(layers):
+                row, col = divmod(i, per_row)
+                x = bin_pos[b] + (col - (per_row - 1) / 2) * 0.105
+                y = 7 - di + (row - (nrows - 1) / 2) * 0.30
+                ax.scatter(x, y, s=34, color=LAYER_COLORS[layer], marker=LAYER_MARKERS[layer],
+                           alpha=0.9, edgecolors="white", linewidths=0.5, zorder=3)
         ax.set_xticks(range(len(bins)))
-        ax.set_xticklabels(["classic\n(\u22642019)", "2020\u20132023", "2024\u20132026"], fontsize=9)
+        ax.set_xticklabels(["\u22642019", "2020\u20132023", "2024\u20132026"], fontsize=9)
         ax.set_title(title, fontsize=11.5, fontweight="bold")
         ax.set_xlim(-0.7, 2.7)
+        ax.set_ylim(-1.05, 7.55)
         ax.grid(axis="y", color="#DDDDDD", lw=0.6, zorder=0)
         for spine in ["top", "right"]:
             ax.spines[spine].set_visible(False)
     axes[0].set_yticks(range(8))
     axes[0].set_yticklabels([f"{d}\n{D_NAMES[d].split('(')[0].strip()[3:]}" for d in reversed(dims)], fontsize=8.5)
     # note: y ticks built for rows top=D1..bottom=D8: rows are 7-di; di=0 at y=7 -> top label D1
-    # annotate the empty D8-E cell
-    axes[0].text(1.0, 0.35, "0 works explicit\n(experience-type axis absent)", ha="center", va="center",
+    # annotate the empty D8-E cell (below the D8 row, where no point is drawn)
+    axes[0].text(1.0, -0.7, "0 works explicit\n(experience-type axis absent)", ha="center", va="center",
                  fontsize=10, fontweight="bold", color="#B22222",
                  bbox=dict(boxstyle="round,pad=0.35", facecolor="#FDECEA", edgecolor="#B22222", lw=1.2))
-    axes[1].text(1.0, 0.35, f"{sum(1 for w in CORPUS if w['D'][7]=='I')} works implicit\n(single cells, axis unnamed)",
+    axes[1].text(1.0, -0.7, f"{sum(1 for w in CORPUS if w['D'][7]=='I')} works implicit\n(single cells, axis unnamed)",
                  ha="center", va="center", fontsize=9, color="#8B6914",
                  bbox=dict(boxstyle="round,pad=0.3", facecolor="#FFF8E7", edgecolor="#8B6914", lw=1.0))
-    fig.suptitle("Evidence map: which dimension of the object of fitting is treated, and when (N = 80 works)",
-                 fontsize=13, fontweight="bold", y=0.99)
-    handles = [plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=c, markersize=9, label=LAYER_NAMES[L])
+    handles = [plt.Line2D([0], [0], marker=LAYER_MARKERS[L], color="w", markerfacecolor=c, markersize=9,
+                          markeredgecolor="white", label=LAYER_NAMES[L])
                for L, c in LAYER_COLORS.items()]
-    fig.legend(handles=handles, loc="lower center", ncol=5, frameon=False, fontsize=9, bbox_to_anchor=(0.5, -0.02))
-    fig.tight_layout(rect=[0, 0.05, 1, 0.96])
-    fig.savefig(os.path.join(FIG_DIR, "fig2_evidence_map.png"), dpi=300, bbox_inches="tight")
-    plt.close(fig)
-    print(f"Figure written: {FIG_DIR}/fig2_evidence_map.png")
+    fig.legend(handles=handles, loc="lower center", ncol=5, frameon=False, fontsize=9, bbox_to_anchor=(0.5, -0.01))
+    fig.tight_layout(rect=[0, 0.05, 1, 1])
+    save_figure(fig, "fig2_evidence_map")
 
 def fig3_stance_heatmap():
     dims = list(D_NAMES.keys())
-    fig, axes = plt.subplots(1, 2, figsize=(13.2, 3.9))
+    fig, axes = plt.subplots(1, 2, figsize=(13.2, 4.2), layout="constrained")
+    label = {"anti_tool": "anti-tool"}
     plots = [(axes[0], "A1", ["support", "deny", "na"], "A1 (descriptive stance) x D-explicit counts"),
              (axes[1], "A2", ["augment", "substitute", "anti_tool", "na"], "A2 (normative stance) x D-explicit counts")]
     for ax, field, order, title in plots:
@@ -970,7 +985,7 @@ def fig3_stance_heatmap():
         im = ax.imshow(mat, cmap="Blues", aspect="auto", vmin=0, vmax=mat.max())
         ax.set_xticks(range(8)); ax.set_xticklabels(dims, fontsize=9)
         ax.set_yticks(range(len(order)))
-        ax.set_yticklabels([f"{v} (n={sum(1 for w in CORPUS if w[field]==v)})" for v in order], fontsize=9)
+        ax.set_yticklabels([f"{label.get(v, v)} (n={sum(1 for w in CORPUS if w[field]==v)})" for v in order], fontsize=9)
         for r in range(len(order)):
             for c in range(8):
                 if mat[r, c] > 0:
@@ -979,9 +994,7 @@ def fig3_stance_heatmap():
         ax.set_title(title, fontsize=10.5, fontweight="bold")
         ax.grid(False)
     fig.colorbar(im, ax=axes, shrink=0.8, label="works with E code")
-    fig.savefig(os.path.join(FIG_DIR, "fig3_stance_dimension_heatmap.png"), dpi=300, bbox_inches="tight")
-    plt.close(fig)
-    print(f"Figure written: {FIG_DIR}/fig3_stance_dimension_heatmap.png")
+    save_figure(fig, "fig3_stance_dimension_heatmap")
 
 def write_corpus_csv():
     path = os.path.join(HERE, "corpus_v1.csv")
@@ -990,7 +1003,7 @@ def write_corpus_csv():
               "tier", "peer_reviewed", "confidence", "concurrent", "arxiv_id", "doi", "url",
               "anchor", "notes"]
     with open(path, "w", newline="", encoding="utf-8") as f:
-        csvw = csv.writer(f)
+        csvw = csv.writer(f, lineterminator="\n")  # LF line endings, as in the tracked CSV
         csvw.writerow(fields)
         for w in CORPUS:
             csvw.writerow([w[k] for k in fields])

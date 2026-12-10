@@ -33,7 +33,7 @@ To make the theory auditable, we coded a purposefully sampled corpus of **N = 80
 
 The one-line result: **the topic is touched; the axis is never named.**
 
-This paper builds on a prior empirical audit: [Success Provides Direction, Failure Provides Precision (DOI 10.5281/zenodo.23355929)](https://doi.org/10.5281/zenodo.23355929). The engineering methodology for practice-flow data is the companion paper *Fitting the Practice: A Data Methodology for Frontier Model Training, with a Readiness Audit of 2026 Flagship Pipelines* ([GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)).
+This paper builds on a prior empirical audit: [Success Provides Direction, Failure Provides Precision (DOI 10.5281/zenodo.23355929)](https://doi.org/10.5281/zenodo.23355929). The engineering methodology for practice-flow data is the companion paper *Fitting the Practice: A Data Methodology for Frontier Model Training* ([GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)).
 
 ## Build
 
@@ -48,14 +48,16 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ```
 paper.pdf / paper_zh.pdf / paper.tex / paper_zh.tex   # both editions (compiled + source)
-references.bib                      # 112 numbered references
+references.bib / references_zh.bib  # 122 numbered references (same works, same order in both editions)
+paper.bbl                           # Compiled bibliography of the English edition
 figures/                            # Fig 1 theory framework, Fig 2 evidence map,
-                                    # Fig 3 stance x dimension heatmap (300 dpi)
+                                    # Fig 3 stance x dimension heatmap (PNG at 300 dpi + vector PDF)
+docs-codebook.md                    # Codebook: A1/A2 + D1-D8 + E/I modality, rules R1-R5, CR1-CR6
 analysis/coding_data.py             # All 80 coded records + reproducible tables/figures
 analysis/corpus_v1.csv              # Full coded corpus (80 works x 24 fields)
 analysis/tables/                    # Table CSVs incl. supplement S1 (concurrent-work row)
-02_experiment_protocol.md           # Codebook: A1/A2 + D1-D8 + E/I modality, rules R1-R5, CR1-CR6
-03_analysis_report.md               # Statistics: binomial CIs, Fisher tests, absence-search log
+analysis/kappa_recoding_v1.json     # Second coder's decisions for the 16 re-coded works
+analysis/kappa_recoding_compute.py  # Cohen's kappa, pooled families, every disagreement
 ```
 
 ## Reproduce
@@ -66,7 +68,7 @@ tectonic paper.tex                 # rebuild the English PDF
 tectonic paper_zh.tex              # rebuild the Chinese PDF
 ```
 
-Every coding decision in `analysis/coding_data.py` carries its supporting quotation, source URL, and confidence tier. All claims are bounded to the corpus ("within this corpus"); the map is a purposeful sample, not a population inference. Cohen's κ from a 20% stratified blind re-coding: **0.731 overall** (pre-registered threshold 0.70); D8 = 0.765, with the D8-explicit count matching the original (0/16). Data and logs: `analysis/kappa_recoding_v1.json`.
+Every coding decision in `analysis/coding_data.py` carries its supporting quotation, source URL, and confidence tier. All claims are bounded to the corpus ("within this corpus"); the map is a purposeful sample, not a population inference. Cohen's κ from a 20% stratified blind re-coding: **0.731 overall** (pre-registered threshold 0.70). The two stance axes pool to 0.778 and the principal result's dimension D8 reaches 0.765, with the D8-explicit count matching the original (0/16); the eight dimension axes pool to 0.483, so the dimension counts other than D8 are the work of one coder with moderate corroboration. Data: `analysis/kappa_recoding_v1.json`; script: `analysis/kappa_recoding_compute.py`.
 
 ## Cite
 
@@ -80,10 +82,6 @@ Every coding decision in `analysis/coding_data.py` carries its supporting quotat
   url     = {https://doi.org/10.5281/zenodo.23391808}
 }
 ```
-
-## AI-assistance disclosure
-
-Literature search, verification, coding, and drafting were conducted with AI assistance under the author's supervision and a rule-governed protocol (codebook rules R1–R5, CR1–CR6); all coded claims carry verbatim or design anchors; single-coder limitations are disclosed in the paper (§5.5). The author is responsible for all content.
 
 ## License
 

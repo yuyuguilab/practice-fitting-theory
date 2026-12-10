@@ -33,7 +33,7 @@
 
 一句话结果：**话题被触及，轴线从未被命名。**
 
-本文建立在此前实证审计之上：[《成功给方向，失败给精度》（DOI 10.5281/zenodo.23355929）](https://doi.org/10.5281/zenodo.23355929)。实践流数据的工程方法论见姊妹篇《拟合实践：前沿模型训练的数据方法论——附 2026 旗舰管线就绪度审计》（[GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)）。
+本文建立在此前实证审计之上：[《成功给方向，失败给精度》（DOI 10.5281/zenodo.23355929）](https://doi.org/10.5281/zenodo.23355929)。实践流数据的工程方法论见姊妹篇《拟合实践：前沿模型训练的数据方法论》（[GitHub: practice-fitting-methodology](https://github.com/yuyuguilab/practice-fitting-methodology)）。
 
 ## 编译
 
@@ -44,17 +44,19 @@ tectonic paper_zh.tex   # 中文版
 
 依赖 [tectonic](https://tectonic-typesetting.dev/)；首次编译从网络下载 CTAN 资源包，之后可用 `tectonic --only-cached` 离线编译。
 
-## 版本
+## 仓库内容
 
 ```
 paper.pdf / paper_zh.pdf / paper.tex / paper_zh.tex   # 中英文论文（编译产物 + 源码）
-references.bib                      # 112 条编号参考文献
-figures/                            # 图1 理论框架、图2 证据地图、图3 立场×维度热图（300dpi）
+references.bib / references_zh.bib  # 122 条编号参考文献（中英两版文献相同、顺序相同）
+paper.bbl                           # 英文版的编译后参考文献
+figures/                            # 图1 理论框架、图2 证据地图、图3 立场×维度热图（PNG 300dpi + 矢量 PDF）
+docs-codebook.md                    # 编码手册：A1/A2 + D1-D8 + E/I 模态，规则 R1-R5、CR1-CR6
 analysis/coding_data.py             # 全部 80 条编码记录 + 可复现表格/图件
 analysis/corpus_v1.csv              # 完整编码语料（80 篇 × 24 字段）
-analysis/tables/                    # 表格 CSV，含增补 S1（并发工作单行记录）
-02_experiment_protocol.md           # 编码手册：A1/A2 + D1-D8 + E/I 模态，规则 R1-R5、CR1-CR6
-03_analysis_report.md               # 统计：二项 CI、Fisher 检验、缺位检索日志
+analysis/tables/                    # 表格 CSV，含增补 S1（同期工作单行记录）
+analysis/kappa_recoding_v1.json     # 16 篇重编码文献的第二编码者判定
+analysis/kappa_recoding_compute.py  # Cohen κ、分组合并值与逐处分歧
 ```
 
 ## 复现
@@ -65,7 +67,7 @@ tectonic paper.tex                 # 重新编译英文 PDF
 tectonic paper_zh.tex              # 重新编译中文 PDF
 ```
 
-`analysis/coding_data.py` 中每条编码决策都带有支持引文、来源 URL 与置信层级。所有主张限定于语料内（“该语料内”）；证据地图是目的性样本，不做总体推断。20% 分层盲重编码的 Cohen κ：**总体 0.731**（预注册门槛 0.70）；D8 = 0.765，且 D8-明确计数与原始一致（0/16）。数据与日志：`analysis/kappa_recoding_v1.json`。
+`analysis/coding_data.py` 中每条编码决策都带有支持引文、来源 URL 与置信层级。所有主张限定于语料内（“该语料内”）；证据地图是目的性样本，不做总体推断。20% 分层盲重编码的 Cohen κ：**总体 0.731**（预注册门槛 0.70）。两条立场轴合并为 0.778，主要结果所在的维度 D8 达 0.765，且 D8-明确计数与原始一致（0/16）；八个维度轴合并为 0.483，因此除 D8 之外的维度计数是单一编码者带有中等程度佐证的工作结果。数据：`analysis/kappa_recoding_v1.json`；脚本：`analysis/kappa_recoding_compute.py`。
 
 ## 引用
 
@@ -79,10 +81,6 @@ tectonic paper_zh.tex              # 重新编译中文 PDF
   url     = {https://doi.org/10.5281/zenodo.23391808}
 }
 ```
-
-## AI 辅助披露
-
-文献检索、核验、编码与起草在作者监督下按规则化协议（编码手册规则 R1–R5、CR1–CR6）借助 AI 完成；所有编码主张均带逐字引文或设计锚点；单编码者局限已在论文 §5.5 如实披露。作者对全部内容负责。
 
 ## 许可
 

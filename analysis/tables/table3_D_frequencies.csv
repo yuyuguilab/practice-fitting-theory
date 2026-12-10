@@ -1,0 +1,9 @@
+Dimension,E (explicit),I (implicit),- (absent),%E (N=80),%E or I
+D1 Works-stock (static archives of human output),6,16,58,7.5%,27.5%
+D2 Practice-flow (regenerating data: telemetry/logs/failure streams),2,7,71,2.5%,11.2%
+D3 Values-preferences,9,1,70,11.2%,12.5%
+D4 Emotion-motivation (functional level),3,0,77,3.8%,3.8%
+D5 Failure experience,8,1,71,10.0%,11.2%
+D6 Population/culture (the 'who' axis),4,4,72,5.0%,10.0%
+D7 Output-distribution coverage,3,4,73,3.8%,8.8%
+D8 Experience-type spectrum (success/failure x expert/novice x typical/edge),0,9,71,0.0%,11.2%
