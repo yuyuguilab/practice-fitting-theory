@@ -41,7 +41,7 @@
    "A_axes": 0.778,
    "D_axes": 0.483
   },
-  "principal_result_check": "second coder's D8-explicit count in sample: 0/16, identical to original; no disagreement crosses an explicit/absent line; 20 of 23 disagreements are implicit/absent boundary calls, one-sided toward I"
+  "principal_result_check": "second coder's D8-explicit count in sample: 0/16, identical to original; of the 23 disagreements (of 160), 16 are original-absent versus second-I, 1 is original-I versus second-absent, 1 is I versus E, 3 cross an explicit/absent line (original absent, second E: W-023 D2, W-025 D3, W-058 D7), and 2 are stance calls (A1 na versus support; A2 na versus substitute); see kappa_recoding_compute.py, which lists every disagreement"
  },
  "access_levels": {
   "full": 10,
