@@ -48,7 +48,7 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ```
 paper.pdf / paper_zh.pdf / paper.tex / paper_zh.tex   # both editions (compiled + source)
-references.bib / references_zh.bib  # 122 numbered references (same works, same order in both editions)
+references.bib / references_zh.bib  # 125 numbered references (same works, same order in both editions)
 paper.bbl                           # Compiled bibliography of the English edition
 figures/                            # Fig 1 theory framework, Fig 2 evidence map,
                                     # Fig 3 stance x dimension heatmap (PNG at 300 dpi + vector PDF)

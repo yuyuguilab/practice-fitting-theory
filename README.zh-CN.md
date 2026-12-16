@@ -48,7 +48,7 @@ tectonic paper_zh.tex   # 中文版
 
 ```
 paper.pdf / paper_zh.pdf / paper.tex / paper_zh.tex   # 中英文论文（编译产物 + 源码）
-references.bib / references_zh.bib  # 122 条编号参考文献（中英两版文献相同、顺序相同）
+references.bib / references_zh.bib  # 125 条编号参考文献（中英两版文献相同、顺序相同）
 paper.bbl                           # 英文版的编译后参考文献
 figures/                            # 图1 理论框架、图2 证据地图、图3 立场×维度热图（PNG 300dpi + 矢量 PDF）
 docs-codebook.md                    # 编码手册：A1/A2 + D1-D8 + E/I 模态，规则 R1-R5、CR1-CR6

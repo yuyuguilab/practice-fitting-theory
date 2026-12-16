@@ -1,4 +1,4 @@
-\begin{thebibliography}{122}
+\begin{thebibliography}{125}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -88,8 +88,10 @@ Shane Legg and Marcus Hutter.
 \bibitem[Morris et~al.(2023)Morris, Sohl-Dickstein, Fiedel,
   et~al.]{morris2023levels}
 M.~R. Morris, J.~Sohl-Dickstein, N.~Fiedel, et~al.
-\newblock Levels of {AGI}: {O}perationalizing progress on the path to {AGI},
+\newblock Levels of {AGI} for {O}perationalizing progress on the path to {AGI},
   2023.
+\newblock Title per the current arXiv record (v2+; originally subtitled with a
+  colon).
 
 \bibitem[Kwa et~al.(2025)Kwa, West, Becker, et~al.]{kwa2025measuring}
 T.~Kwa, B.~West, J.~Becker, et~al.
@@ -192,19 +194,25 @@ Selin~A. Lehr, Kexin Saichandran, Eddie Harmon-Jones, Nicholas Vitali, and
   (35), 2025.
 \newblock \doi{10.1073/pnas.2501823122}.
 
-\bibitem[Hu et~al.(2025)]{hu2025generative}
-T.~Hu et~al.
+\bibitem[Hu et~al.(2025)Hu, Kyrychenko, Rathje, Collier, van~der Linden, and
+  Roozenbeek]{hu2025generative}
+T.~Hu, Y.~Kyrychenko, S.~Rathje, N.~Collier, S.~van~der Linden, and
+  J.~Roozenbeek.
 \newblock Generative language models exhibit social identity biases.
-\newblock \emph{Nature Machine Intelligence}, 7, 2025.
+\newblock \emph{Nature Computational Science}, 5\penalty0 (1):\penalty0 65--75,
+  2025.
 \newblock \doi{10.1038/s43588-024-00741-1}.
-\newblock Online 2024-12-12; author list per journal record (University of
-  Cambridge).
 
-\bibitem[{Anthropic}(2026)]{anthropic2026emotions}
-{Anthropic}.
+\bibitem[Sofroniew et~al.(2026)Sofroniew, Kauvar, Saunders, Chen, Henighan,
+  Hydrie, Citro, Pearce, Tarng, Gurnee, Batson, Zimmerman, Rivoire, Fish, Olah,
+  and Lindsey]{anthropic2026emotions}
+N.~Sofroniew, I.~Kauvar, W.~Saunders, R.~Chen, T.~Henighan, S.~Hydrie,
+  C.~Citro, A.~Pearce, J.~Tarng, W.~Gurnee, J.~Batson, S.~Zimmerman,
+  K.~Rivoire, K.~Fish, C.~Olah, and J.~Lindsey.
 \newblock Emotion concepts and their function in a large language model.
 \newblock Transformer Circuits, 2026.
 \newblock URL \url{https://transformer-circuits.pub/2026/emotions}.
+\newblock Author list per the arXiv record (16 authors).
 
 \bibitem[Hadfield-Menell et~al.(2016)Hadfield-Menell, Russell, Abbeel, and
   Dragan]{hadfield2016cooperative}
@@ -771,6 +779,24 @@ Patrick Butlin, Robert Long, Eric Elmoznino, Yoshua Bengio, Jonathan Birch,
   Peters, Eric Schwitzgebel, Jonathan Simon, and Rufin VanRullen.
 \newblock Consciousness in artificial intelligence: Insights from the science
   of consciousness, 2023.
+
+\bibitem[Kadambi et~al.(2026)Kadambi, D'Elia, Shah,
+  et~al.]{kadambi2026anthropomorphism}
+A.~Kadambi, Y.~D'Elia, T.~Shah, et~al.
+\newblock Anthropomorphism and trust in human--large language model
+  interactions, 2026.
+
+\bibitem[Jones and Bergen(2026)]{jones2026turing}
+C.~R. Jones and B.~K. Bergen.
+\newblock Large language models pass a standard three-party {T}uring test.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 123\penalty0
+  (21):\penalty0 e2524472123, 2026.
+\newblock \doi{10.1073/pnas.2524472123}.
+
+\bibitem[Ibrahim et~al.(2026)Ibrahim, Cheng, Lee, et~al.]{ibrahim2026warning}
+L.~Ibrahim, M.~Cheng, C.~Lee, et~al.
+\newblock Warning labels shift perceptions of sycophantic {AI}, but not its
+  influence, 2026.
 
 \bibitem[Polanyi(1966)]{polanyi1966tacit}
 Michael Polanyi.
